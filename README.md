@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # LLM Engineering - Master AI and LLMs
 
 ## Your 8 week journey to proficiency starts today
@@ -110,3 +111,5 @@ Please do message me or email me at ed@edwarddonner.com if this doesn't work or 
         </td>
     </tr>
 </table>
+=======
+
